@@ -99,8 +99,8 @@ graph TB
 ```
 
 **Guards veto calls to built-ins; they never replace them.** The guard registers no tool at all — in
-this repository `registerTool` is called only under `extensions/web-fetch/` and `extensions/web-search/`,
-and each of those adds a *new* tool. The guard is one additive `tool_call` handler
+this repository `registerTool` is called only under `extensions/ask-user/`, `extensions/incident-report/`,
+`extensions/web-fetch/` and `extensions/web-search/`, and each of those adds a *new* tool. The guard is one additive `tool_call` handler
 (`extensions/guards/index.ts`, decision header *WHY A `tool_call` HANDLER RATHER THAN A TOOL OVERRIDE*):
 every extension's handlers run and pi returns on the first `block`, so a denial here is final **whatever
 the load order**. An override of `write` would be the opposite — safe only while this package loads first.
@@ -426,7 +426,7 @@ exactly why its features are hard to lift.
 
 ## Package structure
 
-Three workspaces. The harness is the pi package; core is the shared shapes; web is outside the manifest.
+Five workspaces: the three below, `packages/test-support/` (the tests' shared helpers) and `site/` (the docs site). The harness is the pi package; core is the shared shapes; web is outside the manifest.
 
 ```
 Enso/
@@ -435,7 +435,7 @@ Enso/
     harness/                # the pi package
       package.json          #   pi manifest: extensions declared EXPLICITLY, logging first
       core/                 #   guard logic, shell segmentation, egress, web-search
-      extensions/           #   guards · web-fetch · web-search
+      extensions/           #   logging · guards · web-fetch · web-search · permission-modes · ask-user · write-receipt · system-prompt · run-context · incident-report
       skills/ prompts/ themes/
     web/                    # the web app — outside the pi manifest
       src/server/           #   routes (prompt · follow · dialog · abort), thread registry

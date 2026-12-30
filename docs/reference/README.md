@@ -12,6 +12,7 @@ fails when the checked-in page differs. Regenerate with `bun <generator> > <page
 | [Environment and configuration](./env-and-config.md) | What enters by environment, the user config, a runtime path or the harness manifest; when is it read? | `scripts/docs/env-and-config.ts` |
 | [Code-local decisions](./decisions.md) | Which leading source headers record a decision, which issues own it, and what sentence opens it? | `scripts/docs/decisions.ts` |
 | [Verification inventory](./verification-inventory.md) | What every gate enforces; what ratchets; which reusable test double drives which seam? | `scripts/docs/verification-inventory.ts` |
+| [Flow diagrams](./flows.md) | What do the control plane and the observation pipeline look like, drawn from the same discovery as the tables? | `scripts/docs/flow-diagrams.ts` |
 
 Generated does not mean inferred. Where behavior cannot be derived safely, a generator carries an
 explicit checked metadata record. Two contracts, and the difference is deliberate. In `decisions`,

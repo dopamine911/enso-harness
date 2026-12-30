@@ -39,7 +39,7 @@ were four such schemas; the subprocess transport they described is deleted.)
 | `guard.ts` | the Tier 0 guard policy |
 | `tool-result.ts` | the two-surface tool-result descriptor (#18) |
 | `observation.ts` | what a pi event becomes for a surface to render |
-| `thread-runtime.ts` | the thread runtime contract the host implements, and the runtime event shape (the rpc-mode vocabulary the host reproduces in-process) |
+| `thread-runtime.ts` | the thread runtime contract the host implements |
 | `web-fetch.ts` | web_fetch's config section, tool parameters, and caps (#54) |
 | `web-search.ts` | web_search's optional config section (backend pin + Tavily domain filters), tool parameters, and the per-attempt deadline (#63) |
 | `config.ts` | the user's `ENSO_HOME/config.json`: the whole-file schema, and the loading contract — absent is the defaults, unreadable fails closed (#59, #421) |
