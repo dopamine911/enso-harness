@@ -439,7 +439,7 @@ screenshots — what it shows, how to open it, and what to look for.
    environment, decisions, verification, flows.
 
 The same content, with search and the generated API reference, is at
-**[the docs site](https://dopamine911.github.io/zen-harness-foundation/)**.
+**[the docs site](https://www.enso.engineer/)**.
 
 ---
 
@@ -449,6 +449,7 @@ The same content, with search and the generated API reference, is at
 packages/core/       schemas and shared contracts (@enso/core)
 packages/harness/    the pi package: extensions (guards, web_fetch, web_search, logging) + core helpers
 packages/web/        the web surface — Bun server hosting pi, plus the browser app
+packages/test-support/  the tests' shared helpers (@enso/test-support)
 scripts/             launchers, the gate, the docs generators   (all TypeScript, no exceptions)
 docs/                architecture, glossary, seams, flows, generated reference
 site/                the Starlight docs site — a projection of docs/, never a second copy
